@@ -1,0 +1,12 @@
+from django.shortcuts import render
+from django.http import HttpResponse
+
+# Create your views here.
+
+
+# Create your tests here.
+
+def index(request):
+    return HttpResponse("you are at the polls index")
+
+
